@@ -52,6 +52,7 @@ Các giá trị `defaultPreset` được hỗ trợ sẵn (người dùng cũng 
    - Cập nhật `"logoSrc": "/logo-custom.svg"` trong cả `src/locales/vi.json` và `src/locales/en.json`, đồng thời cập nhật `<link rel="icon" href="/logo-custom.svg" />` trong `index.html`.
 2. **Cách 2 — AI Agent Tự động Generate Logo SVG mới**:
    - Nếu người dùng chỉ tải CV lên mà chưa có logo riêng, AI Agent lấy **2–3 chữ cái viết tắt tên của người dùng** (ví dụ: `"Nguyễn Văn An"` -> `"NA"`) để viết lại file vector `public/logo-cf.svg` (`viewBox="0 0 120 120"`, nền squircle bo góc `rx="28"` với dải màu gradient Liquid Glass / Cyber-AI).
+3. **Class logo dùng chung (`portfolio-logo`)**: Logo hiển thị trên trang (icon ảnh `<img>`/`<svg>`, không phải chữ wordmark) luôn mang class `portfolio-logo`. Đây là quy ước logo dùng chung của Portfolio V4: khi template chạy trong V4, host điều khiển mọi `.portfolio-logo` (lần đầu khách vào thì logo lắc lư kèm bong bóng "click me !!!", bấm vào mở video giới thiệu). Khi đổi hoặc thêm logo, giữ class này; chạy standalone thì class không có tác dụng.
 
 ### Hướng dẫn xử lý File CV tải lên (`meta.cvUrl`)
 - Khi người dùng tải file CV `.pdf` lên cho AI, AI copy file đó vào `public/cv.pdf` và đặt `"cvUrl": "/cv.pdf"` (đồng thời cập nhật mục CV trong `contact.socials`).

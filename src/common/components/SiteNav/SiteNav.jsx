@@ -51,7 +51,7 @@ export function SiteNav() {
             alt=""
             width={32}
             height={32}
-            className="size-8 rounded-[9px] ring-1 ring-white/20 transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-105"
+            className="portfolio-logo size-8 rounded-[9px] ring-1 ring-white/20 transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-105"
           />
           <span className={`tracking-tight ${isDark ? "text-white" : "text-[#070b19]"}`}>
             {meta.brandName}
