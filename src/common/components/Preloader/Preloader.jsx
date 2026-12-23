@@ -52,6 +52,7 @@ export function Preloader({ onComplete }) {
   return (
     <div
       aria-live="polite"
+      className="portfolio-preloader"
       style={{
         position: "fixed",
         inset: 0,
